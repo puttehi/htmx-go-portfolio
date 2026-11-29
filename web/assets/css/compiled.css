@@ -675,8 +675,7 @@ video {
   & a:not(.anchor-link, .anchor-link-small):hover {
     text-decoration-line: underline;
   }
-  & a:is([href^="https://"], [href^="http://"]):not(:has(> img))::after,
-        & a:is([href^="https://"], [href^="http://"]) > p:last-child::after {
+  & a:is([href^="https://"], [href^="http://"]):not(:has(> img))::after {
     content: url("/svg/box-arrow-up-right.svg");
     display: inline-block;
     width: 1.2rem;
@@ -892,16 +891,8 @@ video {
   margin-bottom: 0.5rem;
 }
 
-.mb-2 {
-  margin-bottom: 0.5rem;
-}
-
 .mb-4 {
   margin-bottom: 1rem;
-}
-
-.ml-2 {
-  margin-left: 0.5rem;
 }
 
 .mt-12 {
@@ -1002,6 +993,10 @@ video {
 
 .justify-between {
   justify-content: space-between;
+}
+
+.gap-4 {
+  gap: 1rem;
 }
 
 .divide-x-2 > :not([hidden]) ~ :not([hidden]) {
