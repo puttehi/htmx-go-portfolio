@@ -1,5 +1,5 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>{{ .Site.Title }}</title>
-{{ with resources.Get "/css/compiled.css" }}
-<link rel="stylesheet" href="{{ .Permalink }}" type="text/css" media="all" />
+{{ with resources.Get "/css/compiled.css" | fingerprint }}
+<link rel="stylesheet" href="{{ .Permalink }}" integrity="{{ .Data.Integrity }}" type="text/css" media="all" />
 {{ end }}
